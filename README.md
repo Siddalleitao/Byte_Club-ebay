@@ -538,6 +538,13 @@ Important actions use hold-to-confirm:
 - RTL languages mirror pane order and swipe direction
 - First launch shows a 3-card tutorial (skippable, shown once)
 
+### Video demo
+https://github.com/user-attachments/assets/29bc77b8-ce31-4bc9-ad62-ec440704e604
+
+
+
+
+
 ### Offline
 
 - An offline banner appears when the network is lost; data reloads when it comes back
